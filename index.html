@@ -150,6 +150,17 @@
       nav { gap: .85rem; }
       nav a { font-size: .84rem; }
     }
+    nav .nav-donate {
+      background: var(--wine);
+      color: white;
+      padding: .7rem 1rem;
+      border-radius: .25rem;
+      white-space: nowrap;
+    }
+    @media (max-width: 30rem) {
+      .header-inner { flex-wrap: wrap; gap: .4rem; padding-block: .6rem; }
+      nav { flex-wrap: wrap; }
+    }
     @media print {
       body { font-size: 10.5pt; }
       .wrap { max-width: none; padding-inline: 0; }
@@ -179,6 +190,7 @@
       <nav aria-label="Page navigation">
         <a href="#shabbaton-appeal">The Campaign</a>
         <a href="#contact">Contact</a>
+        <a class="nav-donate" href="https://pay.banquest.com/klscholarship">Donate Now</a>
       </nav>
     </div>
   </header>
