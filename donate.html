@@ -1,0 +1,339 @@
+---
+permalink: /donate/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#552533">
+  <meta name="description" content="Help a student take part in a weekend of Shabbat meals, Torah learning and Jewish community. Give to the International Shabbaton Scholarship Fund.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="International Shabbaton Scholarship Fund">
+  <meta property="og:description" content="Help a student join the Shabbat table. Your gift helps cover the cost of attending the International Shabbaton.">
+  <link rel="canonical" href="https://shabbaton.net/donate/">
+  <meta property="og:url" content="https://shabbaton.net/donate/">
+  <meta property="og:image" content="https://shabbaton.net/community.jpg">
+  <title>International Shabbaton Scholarship Fund</title>
+  <style>
+    @font-face {
+      font-family: "Shabbaton Serif";
+      src: url("/font-1.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Shabbaton Sans";
+      src: url("/font-2.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Shabbaton Sans";
+      src: url("/font-3.woff2") format("woff2");
+      font-weight: 700;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: light;
+      --wine: #552533;
+      --wine-dark: #3f1c28;
+      --paper: #fffdf8;
+      --paper-warm: #f5eee5;
+      --ink: #282522;
+      --muted: #60564d;
+      --gold: #906338;
+      --rule: #d6c6b6;
+      --serif: "Shabbaton Serif", Georgia, serif;
+      --sans: "Shabbaton Sans", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.58 var(--sans);
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+    .skip {
+      position: absolute;
+      top: .4rem;
+      left: .7rem;
+      transform: translateY(-160%);
+      background: white;
+      padding: .6rem 1rem;
+      z-index: 5;
+    }
+    .skip:focus { transform: none; }
+    .wrap { max-width: 85rem; margin-inline: auto; padding-inline: clamp(1.35rem, 5vw, 5rem); }
+    header { border-bottom: 1px solid var(--rule); }
+    .header-inner {
+      min-height: 5.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .wordmark {
+      display: inline-grid;
+      gap: .14rem;
+      color: var(--wine);
+      line-height: 1;
+      text-decoration: none;
+    }
+    .wordmark-small { font: 700 .65rem/1.05 var(--sans); letter-spacing: .19em; text-transform: uppercase; }
+    .wordmark-name { font: 400 1.7rem/.95 var(--serif); letter-spacing: -.055em; }
+    nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.2rem); }
+    nav a { font-weight: 700; font-size: .9rem; text-decoration: none; color: var(--wine); padding-block: .7rem; }
+    nav a:hover, .contact:hover { text-decoration: underline; text-underline-offset: .23em; }
+    main:focus { outline: none; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4.6vw, 4.6rem);
+      align-items: center;
+      padding-block: clamp(2.8rem, 5.5vw, 5.4rem);
+    }
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--gold);
+      font: 700 .77rem/1.5 var(--sans);
+      text-transform: uppercase;
+      letter-spacing: .14em;
+    }
+    h1, h2 { font-family: var(--serif); font-weight: 400; color: var(--wine); }
+    h1 { margin: 0; max-width: 12.2em; font-size: clamp(2.55rem, 5vw, 4.7rem); line-height: 1.055; letter-spacing: -.055em; }
+    .lead { margin: 1.4rem 0 1.65rem; max-width: 36rem; font-size: clamp(1.04rem, 1.28vw, 1.18rem); line-height: 1.65; }
+    .give {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3.1rem;
+      padding: .81rem 1.35rem;
+      border: 1px solid var(--wine);
+      border-radius: .22rem;
+      background: var(--wine);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .give:hover { background: var(--wine-dark); }
+    .give:focus-visible { outline-color: var(--wine); }
+    .photo { margin: 0; width: 100%; }
+    .photo-window {
+      overflow: hidden;
+      aspect-ratio: 1.4;
+      border-radius: .2rem clamp(2.5rem, 5vw, 5rem) .2rem .2rem;
+      background: var(--paper-warm);
+    }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 16% 50%; }
+    figcaption { margin: .6rem 0 0; font-size: .84rem; color: var(--muted); }
+    .details { background: var(--paper-warm); border-block: 1px solid var(--rule); }
+    .details-inner {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(2rem, 7vw, 6rem);
+      padding-block: clamp(2.35rem, 4.1vw, 4rem);
+    }
+    .details article { max-width: 34rem; }
+    h2 { margin: 0 0 .75rem; font-size: clamp(1.55rem, 2.2vw, 2.05rem); line-height: 1.17; letter-spacing: -.035em; }
+    .details p { margin: 0; }
+    .contact-row { display: flex; align-items: baseline; gap: .4rem 1.15rem; flex-wrap: wrap; padding-block: 1.5rem 1.85rem; }
+    .contact-row p { color: var(--muted); margin: 0; }
+    .contact { color: var(--wine); text-decoration-thickness: 1px; text-underline-offset: .19em; overflow-wrap: anywhere; }
+    @media (max-width: 46rem) {
+      .header-inner { min-height: 4.5rem; }
+      .hero { grid-template-columns: 1fr; gap: 1.8rem; padding-block: 2.55rem 1.9rem; }
+      h1 { max-width: 12em; font-size: clamp(2.5rem, 8.7vw, 3.8rem); }
+      .lead { margin-block: 1rem 1.25rem; }
+      .photo-window { aspect-ratio: 2.35; border-top-right-radius: 2rem; }
+      .details-inner { grid-template-columns: 1fr; gap: 1.8rem; }
+    }
+    @media (max-width: 32rem) {
+      nav { gap: .85rem; }
+      nav a { font-size: .84rem; }
+    }
+    nav .nav-donate {
+      background: var(--wine);
+      color: white;
+      padding: .7rem 1rem;
+      border-radius: .25rem;
+      white-space: nowrap;
+    }
+    @media (max-width: 30rem) {
+      .header-inner { flex-wrap: wrap; gap: .4rem; padding-block: .6rem; }
+      nav { flex-wrap: wrap; }
+    }
+    @media print {
+      body { font-size: 10.5pt; }
+      .wrap { max-width: none; padding-inline: 0; }
+      .header-inner { min-height: 3.5rem; }
+      nav, .skip { display: none; }
+      .hero { padding-block: 1.4rem; gap: 1.4rem; grid-template-columns: 1.2fr 1fr; }
+      .eyebrow { margin-bottom: .5rem; }
+      h1 { font-size: 27pt; }
+      .lead { font-size: 11pt; margin: .7rem 0; }
+      .photo-window { aspect-ratio: 1.35; }
+      .give { background: white; color: var(--wine); min-height: 0; padding: .45rem .75rem; }
+      .give::after { content: " (pay.banquest.com/klscholarship)"; font-size: 8pt; font-weight: 400; }
+      .details-inner { grid-template-columns: repeat(2, 1fr); gap: 2rem; padding-block: 1.2rem; }
+      h2 { font-size: 16pt; }
+      .contact-row { padding-block: 1rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-inner">
+      <a href="/" class="wordmark" aria-label="International Shabbaton home">
+        <span class="wordmark-small">International</span>
+        <span class="wordmark-name">Shabbaton</span>
+      </a>
+      <nav aria-label="Page navigation">
+        <a href="#shabbaton-appeal">The Campaign</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-donate" href="https://pay.banquest.com/klscholarship">Donate Now</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" style="background:white"><figure class="photo" style="max-width:730px;margin:0 auto;padding:16px 12px 0">
+        <div class="photo-window">
+          <img src="/community.jpg" width="2550" height="825" alt="A collage of past Shabbaton gatherings, with young attendees smiling together and families celebrating.">
+        </div>
+        <figcaption>Scenes from past Shabbaton gatherings</figcaption>
+      </figure>
+<section id="shabbaton-intro" lang="en" style="box-sizing:border-box;max-width:730px;background-color:#FFFFFF;color:#233538;margin:0 auto;padding:clamp(14px,3vw,24px);font-family:Georgia, &quot;Times New Roman&quot;, serif;padding-bottom:12px;"><div style="border-top:2px solid #BB9757;padding-top:20px;"><p style="font:700 clamp(13px,2.6vw,15px)/1.4 Arial, Helvetica, sans-serif;letter-spacing:.09em;color:#865915;text-align:center;margin:0 auto 9px;text-wrap:balance;">YOUR DONATION IS MORE THAN CHARITY.</p><h1 style="margin:0 auto 18px;font:bold clamp(24px,5.1vw,36px)/1.14 Georgia, &quot;Times New Roman&quot;, serif;letter-spacing:-.02em;text-wrap:balance;color:#0B3B3D;text-align:center;">IT IS YOUR INVESTMENT IN THE FUTURE OF THE JEWISH PEOPLE.</h1><p style="margin:0 auto 6px;font:bold clamp(16px,2.6vw,19px)/1.38 Arial, Helvetica, sans-serif;text-align:center;color:#104B49;text-wrap:balance;">17th Annual International Shabbaton</p><p style="margin:0;font:700 16px/1.45 Arial, Helvetica, sans-serif;text-align:center;color:#233538;">March 26–28, 2027</p><p style="margin:0;font:400 16px/1.45 Arial, Helvetica, sans-serif;text-align:center;color:#233538;">Armon Hotel, Stamford, Connecticut</p></div>
+<div style="background-color:#F8F4EA;margin:22px auto 18px;padding:18px 8px;"><p style="font:700 clamp(13px,2.6vw,15px)/1.4 Arial, Helvetica, sans-serif;letter-spacing:.09em;color:#865915;text-align:center;margin:0 auto 9px;text-wrap:balance;">OUR 2027 SCHOLARSHIP CAMPAIGN</p><h2 style="font:700 clamp(23px,4.7vw,32px)/1.18 Georgia, &quot;Times New Roman&quot;, serif;text-align:center;margin:0 auto;text-wrap:balance;color:#0B3B3D;">$118,500 FOR 190 SCHOLARSHIPS</h2></div>
+<h2 style="text-align:center;color:#104B49;font:700 clamp(17px,3.2vw,21px)/1.35 Arial, Helvetica, sans-serif;margin:0 auto;text-wrap:balance;">SPONSOR A SCHOLARSHIP TODAY</h2></section><p style="text-align:center;margin:12px auto 28px"><a class="give" href="https://pay.banquest.com/klscholarship">Donate to the scholarship fund</a></p><div style="max-width:730px;margin:0 auto;padding:0 16px 22px;text-align:center">
+  <iframe title="17th International Shabbaton highlights" width="640" height="360" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" src="https://www.youtube.com/embed/xe0qLNkBnmQ" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  <p style="margin:.6rem 0 0"><a href="https://youtu.be/xe0qLNkBnmQ?si=0VWgdA42FtzUYWfm">Watch the International Shabbaton highlights on YouTube</a></p>
+</div>
+<section id="shabbaton-appeal" lang="en" style="box-sizing:border-box;max-width:730px;background-color:#FFFFFF;color:#233538;margin:0 auto;padding:clamp(14px,3vw,24px);font-family:Georgia, &quot;Times New Roman&quot;, serif;padding-top:22px;"><p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">At a time when antisemitism is reaching alarming proportions across America and around the world, and assimilation threatens the very future of Jewish life for countless families, we face one of the greatest challenges of our generation.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">How do we raise a generation of Jews who, in the face of hatred and intimidation, will stand tall, proud of who they are, deeply connected to their faith, their heritage, their people and the Land of Israel?</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">How do we ensure that our children and grandchildren will have the knowledge, the courage and the desire to remain proudly Jewish?</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Jewish students face hostility and intimidation on college campuses. Young Jews hesitate to wear a Magen David openly. Parents are increasingly concerned about the world in which their children will grow up.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">And while we rightfully invest tremendous resources in protecting Jewish lives, we must invest with equal determination in protecting Jewish life itself.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">Now more than ever, we must strengthen Jewish identity, instill Jewish pride, deepen our unbreakable bond with Israel and ensure that no Jew stands alone.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">This is precisely why the International Shabbaton is so vitally important today.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">ONE SHABBATON CAN CHANGE THE DESTINY OF GENERATIONS</h2>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Over the past 16 years, thousands of Jews have participated in the International Shabbaton.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">In recent years, we have welcomed an average of more than 1,200 participants each year — students, young professionals and families from across the United States and Canada.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Three unforgettable days of immersion in Jewish life, Torah learning, inspiring encounters, meaningful conversations, concerts, friendship and the incomparable atmosphere of Shabbat.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">For many participants, it is the first complete Shabbat of their lives.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">For others, it is the first time that three generations of their family celebrate Shabbat together.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">We have seen tears in the eyes of grandparents as they watch their grandchildren light Shabbat candles, sing Jewish songs and celebrate their Judaism with joy and pride.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">Today, we have the sacred responsibility to ensure that our children know what it means to be Jewish — and why it is such a privilege.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">THREE DAYS THAT CAN LAST A LIFETIME</h2>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Throughout the weekend, more than 70 lectures, workshops and interactive sessions take place, with multiple programs running simultaneously, allowing each participant to explore the subjects that speak most deeply to them.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Torah and Jewish wisdom. Marriage and family life. Parenting and Jewish education. Israel and Jewish leadership. Science, psychology, Jewish history, Kabbalah and much more.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Our program features internationally renowned rabbis, educators, scholars, scientists, psychologists, journalists, artists and community leaders.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Over the years, the Shabbaton has welcomed members of the Israeli Knesset and the United States Congress, senators, ambassadors, diplomats and prominent advocates in the fight against antisemitism.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Our children’s camp, dedicated teen programs, singles events, matchmaking opportunities and educational programs for young families ensure that every generation finds its place.</p>
+<p style="font:italic 400 clamp(21px,3.6vw,26px)/1.36 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:26px auto 4px;max-width:31em;text-wrap:balance;text-align:center;">We often tell our children that they should be proud to be Jewish.</p>
+<p style="font:italic bold clamp(21px,3.6vw,26px)/1.36 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 auto 28px;max-width:31em;text-wrap:balance;text-align:center;">At the Shabbaton, they discover why.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">ONE PEOPLE. ONE HEART. ONE ISRAEL.</h2>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">At a time when Israel’s very right to exist is being challenged, it is especially important to strengthen our younger generation’s unbreakable bond with the Land of Israel.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Over the years, the Shabbaton has brought our community face-to-face with Israeli leaders, soldiers, heroes, survivors of terrorist attacks and freed hostages.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">One of the most unforgettable moments of our 2025 Shabbaton was when Judith Raanan, who had been held hostage by Hamas in Gaza, shared her extraordinary story of survival and the faith that sustained her throughout her captivity.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">The audience rose in a standing ovation, many with tears in their eyes.</p>
+<p style="font:bold clamp(19px,3vw,22px)/1.48 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;margin:24px auto;padding:16px 18px;background-color:#EFF6F4;border-left:3px solid #BC9453;text-wrap:pretty;">Israel is our homeland. Its people are our family. Its future is inseparable from our own.</p>
+<div style="margin:42px 0 0;"><p style="font:700 clamp(13px,2.6vw,15px)/1.4 Arial, Helvetica, sans-serif;letter-spacing:.09em;color:#865915;text-align:center;margin:0 auto 9px;text-wrap:balance;">THE SHABBATON ENDS ON SUNDAY.</p><h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:0 auto 20px;text-wrap:balance;break-after:avoid;">WHAT HAPPENS THE FOLLOWING FRIDAY NIGHT?</h2></div>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">A mother raising two young children on her own was able to attend the Shabbaton thanks to the generosity of a donor who sponsored their participation.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">Today, both children attend a Jewish school.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Every Friday, Shabbat candles are lit in their home.</p>
+<p style="font:bold clamp(19px,3vw,22px)/1.48 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;margin:24px auto;padding:16px 18px;background-color:#EFF6F4;border-left:3px solid #BC9453;text-wrap:pretty;">The person who sponsored that one weekend has a share in their mitzvah every single week.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Marina Braverman first came to the Shabbaton as a teenager with her parents. Years later, she met her husband, Alex, at our singles program. Today, they return with their two children.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">As Marina shared in an interview with Chabad.org:</p>
+<p style="font:italic 400 clamp(21px,3.6vw,26px)/1.36 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:25px auto;max-width:31em;text-wrap:balance;text-align:center;">“It gives us tremendous inspiration that lasts the whole year.”</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Over the years, thousands of participants have strengthened their connection to Judaism and taken meaningful steps toward a more fulfilling Jewish life.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Children have transferred to Jewish schools. Young people have met their future spouses and established Jewish homes. Families have begun observing Shabbat, studying Torah and participating in their local Jewish communities.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">And often, it is through their children that parents rediscover their own Judaism.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">This is the extraordinary power of one Shabbaton.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">WHEN A JEW WANTS TO COME CLOSER TO JUDAISM, SHOULD MONEY STAND IN THE WAY?</h2>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Every year, we receive heartfelt requests from students, young families and mothers raising children on their own who deeply want to attend the Shabbaton but simply cannot afford the full cost.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">Some are searching for a Jewish community.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">Some are taking their very first steps toward Judaism.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Others are determined to give their children the Jewish upbringing they themselves never had.</p>
+<p style="font:bold clamp(19px,3vw,22px)/1.48 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;margin:24px auto;padding:16px 18px;background-color:#EFF6F4;border-left:3px solid #BC9453;text-wrap:pretty;">With your help, we can open the doors of the Shabbaton to them.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">The actual cost of participation is considerably higher than the scholarship amounts listed below.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Participants contribute toward their stay, and your generosity helps bridge the gap between what they can afford and the actual cost of the weekend.</p>
+<div style="margin:28px 0 16px;padding:0 0 0 14px;border-left:3px solid #BC9453;break-inside:avoid;"><h3 style="margin:0;font:700 clamp(17px,3vw,20px)/1.38 Arial, Helvetica, sans-serif;text-wrap:balance;color:#104B49;">STUDENTS — $50,000</h3><p style="margin:4px 0 0;font:700 16px/1.4 Arial, Helvetica, sans-serif;color:#865915;">100 students × $500</p></div>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">At a time when Jewish students face rampant antisemitism, hostility and harassment, we must give them the knowledge, confidence and spiritual strength to stand proudly as Jews and speak up for Israel.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Your scholarship will help a young person discover the richness of their spiritual heritage, build lasting Jewish friendships and experience the strength of belonging to a Jewish community that is always there to support them.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">One of our greatest priorities is to help young Jews meet their soulmates, establish Jewish homes and raise a new generation of proud Jewish children.</p>
+<div style="margin:28px 0 16px;padding:0 0 0 14px;border-left:3px solid #BC9453;break-inside:avoid;"><h3 style="margin:0;font:700 clamp(17px,3vw,20px)/1.38 Arial, Helvetica, sans-serif;text-wrap:balance;color:#104B49;">MOTHERS RAISING CHILDREN ON THEIR OWN — $30,000</h3><p style="margin:4px 0 0;font:700 16px/1.4 Arial, Helvetica, sans-serif;color:#865915;">40 families × $750</p></div>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">For a mother raising her children on her own, providing them with meaningful Jewish experiences can be financially overwhelming.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Your generosity will give her and her children the opportunity to experience the warmth of a Jewish community, the beauty of Shabbat and the joy of celebrating their heritage together.</p>
+<div style="margin:28px 0 16px;padding:0 0 0 14px;border-left:3px solid #BC9453;break-inside:avoid;"><h3 style="margin:0;font:700 clamp(17px,3vw,20px)/1.38 Arial, Helvetica, sans-serif;text-wrap:balance;color:#104B49;">YOUNG FAMILIES WITH CHILDREN — $38,500</h3><p style="margin:4px 0 0;font:700 16px/1.4 Arial, Helvetica, sans-serif;color:#865915;">50 families × $770</p></div>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:left;text-wrap:pretty;">The Jewish future begins in the Jewish home.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">By sponsoring a young family, you are helping parents pass on to their children a love of Judaism, a strong sense of Jewish identity and traditions that can endure for generations.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">GIVE A CHILD THE JOY OF BEING JEWISH</h2>
+<div style="margin:28px 0 16px;padding:0 0 0 14px;border-left:3px solid #BC9453;break-inside:avoid;"><h3 style="margin:0;font:700 clamp(17px,3vw,20px)/1.38 Arial, Helvetica, sans-serif;text-wrap:balance;color:#104B49;">CHILDREN’S CAMP — $38,000</h3><p style="margin:4px 0 0;font:700 16px/1.4 Arial, Helvetica, sans-serif;color:#865915;">300 children • 40 counselors</p></div>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Long after children forget the details of a lesson, they remember how they felt.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">The excitement of their first Jewish camp experience. The songs they learned. The friendships they made. The joy of celebrating Shabbat together.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Our children’s program combines Jewish education, creative activities, entertainment and friendship in a warm, nurturing environment.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">While parents cover the cost of their children’s meals, the educational programs, activities, babysitting, entertainment and staff accommodations require additional sponsorship.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Your generosity also allows parents to participate fully in the Shabbaton’s lectures, workshops and educational programs.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">For many children, these three days can be the first step toward a Jewish education and the beginning of a lifelong love of Judaism.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">OUR TOTAL FUNDRAISING GOAL</h2>
+<table style="border-collapse:collapse;table-layout:auto;border:0;margin:0 0 23px;width:100%;max-width:100%;"><thead><tr style="break-inside:avoid;"><th scope="col" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#0B3B3D;color:#FFFFFF;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Program</th><th scope="col" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#0B3B3D;color:#FFFFFF;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;">Amount</th></tr></thead>
+<tbody><tr style="break-inside:avoid;"><th scope="row" style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">100 student scholarships</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$50,000</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">40 scholarships for mothers and their children</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$30,000</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">50 scholarships for young families</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$38,500</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Children’s camp</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$38,000</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#F5EAD3;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">TOTAL</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#F5EAD3;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$156,500</td></tr>
+</tbody></table>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">BECOME OUR PARTNER IN THIS GREAT MITZVAH</h2>
+<table style="border-collapse:collapse;table-layout:auto;border:0;margin:0 0 23px;width:100%;max-width:100%;"><thead><tr style="break-inside:avoid;"><th scope="col" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#0B3B3D;color:#FFFFFF;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;">Your contribution</th><th scope="col" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#0B3B3D;color:#FFFFFF;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">What you make possible</th></tr></thead>
+<tbody><tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$180</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Contribute toward a scholarship</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$360</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Help a student or family attend</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$500</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor one student</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$750</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor a mother and her children</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$770</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor one young family</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$1,500</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor three students</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$3,850</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor five young families</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$5,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor ten students</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$7,700</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor ten young families</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$10,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor twenty students</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$18,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Become a major sponsor of the children’s camp</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$25,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor fifty students</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$36,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Become a major scholarship partner</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$38,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor the entire children’s camp</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$50,000</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor all 100 student scholarships</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$59,250</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#FBFBFA;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Underwrite half of the scholarship campaign</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$118,500</th><td style="font:400 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#ECF4F1;color:#233538;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Sponsor all 190 scholarships</td></tr>
+<tr style="break-inside:avoid;"><th scope="row" style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#F5EAD3;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;width:30%;font-variant-numeric:tabular-nums;white-space:nowrap;">$156,500</th><td style="font:700 clamp(14px,2.6vw,16px)/1.43 Arial, Helvetica, sans-serif;background-color:#F5EAD3;color:#0B3B3D;padding:11px clamp(7px,2vw,14px);text-align:left;vertical-align:middle;border:0;border-bottom:1px solid #DCE8E4;">Underwrite the entire scholarship and children’s camp campaign</td></tr>
+</tbody></table>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Every contribution, regardless of its size, will be received with heartfelt gratitude.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">You may dedicate your sponsorship in honor or in memory of a loved one, or as a merit for health, happiness and blessings for your family.</p>
+<h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:42px auto 20px;text-wrap:balance;break-after:avoid;">YOUR INVESTMENT IN ETERNITY</h2>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Our Sages teach that whoever saves a single life is considered to have saved an entire world.</p>
+<p style="font:italic bold clamp(21px,3.6vw,26px)/1.36 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:25px auto;max-width:31em;text-wrap:balance;text-align:center;">How many worlds can one scholarship create?</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">A student discovers the beauty of Judaism.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">A young couple meets and establishes a Jewish home.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 5px;text-align:left;text-wrap:pretty;">A child begins attending a Jewish school.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">Years later, that child becomes a parent and passes on the same love of Judaism to another generation.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">You may never know how many Jewish homes will be established, how many children will be born and how many generations will remain connected to their Jewish heritage because of what you do today.</p>
+<p style="font:bold clamp(19px,3vw,22px)/1.48 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;margin:24px auto;padding:16px 18px;background-color:#EFF6F4;border-left:3px solid #BC9453;text-wrap:pretty;">The most powerful response to antisemitism is a generation of Jews who know their history, take pride in their identity, love Israel, live their Judaism with joy and pass their spiritual heritage on to their children.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">And perhaps, many years from now, a child whose participation you sponsored today will stand with tears of joy, watching his own grandchildren celebrate Shabbat.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 5px;text-align:center;text-wrap:pretty;">You may never meet those grandchildren.</p>
+<p style="font:bold clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#104B49;margin:0 0 16px;text-align:center;text-wrap:pretty;">But you will forever have a share in their Jewish future.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">We invite you to join us in this great mitzvah.</p>
+<p style="font:normal clamp(17px,2.5vw,19px)/1.6 Georgia, &quot;Times New Roman&quot;, serif;color:#233538;margin:0 0 16px;text-align:left;text-wrap:pretty;">May the Almighty bless you and your family with good health, happiness, prosperity and abundant Jewish nachas from your children and grandchildren.</p>
+<div style="margin:36px auto 22px;border-top:1px solid #CEB385;padding-top:26px;"><p style="font:700 clamp(13px,2.6vw,15px)/1.4 Arial, Helvetica, sans-serif;letter-spacing:.09em;color:#865915;text-align:center;margin:0 auto 9px;text-wrap:balance;">YOUR DONATION IS MORE THAN CHARITY.</p><h2 style="font:700 clamp(21px,4.6vw,29px)/1.24 Georgia, &quot;Times New Roman&quot;, serif;color:#0B3B3D;text-align:center;letter-spacing:-.012em;margin:0 auto 20px;text-wrap:balance;break-after:avoid;">IT IS YOUR INVESTMENT IN THE ETERNITY OF THE JEWISH PEOPLE.</h2><p style="margin:0;font:700 21px/1.3 Arial, Helvetica, sans-serif;letter-spacing:.06em;text-align:center;color:#104B49;">AM YISRAEL CHAI!</p></div>
+<p style="margin:24px auto 5px;color:#233538;font:italic 18px/1.5 Georgia, &quot;Times New Roman&quot;, serif;text-align:center;">With heartfelt gratitude,</p>
+<p style="margin:0;color:#104B49;font:bold 22px/1.35 Georgia, &quot;Times New Roman&quot;, serif;text-align:center;">Rabbi Benzion Laskin</p>
+<p style="margin:3px auto 24px;font:400 16px/1.45 Arial, Helvetica, sans-serif;color:#233538;text-align:center;text-wrap:balance;">Director, International Shabbaton</p>
+<p style="margin:0 auto;font:400 16px/1.6 Arial, Helvetica, sans-serif;color:#233538;text-align:center;border-top:1px solid #CEB385;padding:20px 5px;text-wrap:balance;">For major gifts, business sponsorships and partnership opportunities, please contact Rabbi Laskin directly at <a href="tel:+13479932144" style="color:#104B49;font-weight:bold;white-space:nowrap;text-decoration:underline;">347-993-2144</a>.</p></section><p style="text-align:center;margin:12px auto 28px"><a class="give" href="https://pay.banquest.com/klscholarship">Donate to the scholarship fund</a></p></main>
+  <footer id="contact">
+    <div class="wrap contact-row">
+      <p>Questions about scholarships?</p>
+      <a class="contact" href="mailto:shabbaton@chamah.org">shabbaton@chamah.org</a>
+    </div>
+  </footer>
+</body>
+</html>
